@@ -1,6 +1,6 @@
 # Light-Curve Residual Noise Regenerator
 
-A Python script to inspect light-curve residual time series (`res_lc.dat`), train a 5-fold cross-validated `RandomForestRegressor` to predict binned `log10(PSD)` spectra, generate synthetic residual realizations with empirical quantile mapping and a residual peak component, and evaluate summary/spectral metrics.
+A Python script to inspect light-curve residual time series (`res_lc.dat`), train a 5-fold cross-validated machine learning`RandomForestRegressor` to predict binned `log10(PSD)` spectra, generate synthetic residual realizations with empirical quantile mapping and a residual peak component, and evaluate summary/spectral metrics.
 
 ## Requirements
 
